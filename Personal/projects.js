@@ -1,5 +1,8 @@
-// Edit cover images, titles, captions and featured order here.
-const featured = ["biostate", "nyu", "zen"];
+const featured = [
+  "biostate",
+  "nyu",
+  "zen"
+];
 const projects = [
   {
     "id": "biostate",
@@ -7,8 +10,8 @@ const projects = [
     "nameKey": "",
     "desc": "Wefunder Pitch Deck · Information Design",
     "descKey": "bioDescription",
-    "img": "images/bio-home-thumb.jpg",
-    "alt": "Biostate.AI Wefunder pitch deck cover"
+    "img": "images/upload-1797388744764-5fcf3531-c1c4-4c5c-a8a6-b76730f14e13.webp",
+    "alt": "Manhole Wefunder pitch deck cover"
   },
   {
     "id": "nyu",
@@ -16,7 +19,7 @@ const projects = [
     "nameKey": "",
     "desc": "Orientation Week · Visual identity & event design",
     "descKey": "nyuDescription",
-    "img": "images/nyu-installation.webp",
+    "img": "images/upload-1797388774485-959d2dc7-7f2e-4f31-95ec-3e44621c0f9a.webp",
     "alt": "Colorful Qilin mascot outdoor installation at NYU Shanghai"
   },
   {
