@@ -1,7 +1,7 @@
 (()=>{
 'use strict';
 
-const $ = s => document.querySelector(s);
+const $=s=>document.querySelector(s), repo='minniewang136/Minnie', folder='Personal/', apiRoot='https://api.github.com/repos/'+repo;
 const repo = 'minniewang136/Minnie';
 const folder = 'Personal/';
 const apiRoot = 'https://api.github.com/repos/' + repo;
